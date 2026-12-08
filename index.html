@@ -3,9 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script defer src="js/script.js"></script>
+    <title>PromoENI</title>
 </head>
 <body>
+    <header>
+        <div class="entete">
+        <img id="logo-eni" src="Ressources/logo.png" alt="Logo-ENI">
+        <h2 id="annee-promo">Promo Dévéloppement Web et Web Mobile 11-2026</h2>
+        </div>
+        
+        <nav class="menu">
+            <a class="options-menu" id="accueil" href="index.html">Accueil</a>
+            <a class="options-menu" id="preferences" href="html/preferences.html">Préférences</a>
+            <a class="options-menu" id="carte" href="html/carte.html">Carte</a>
+            <a class="options-menu" id="informations" href="html/informations.html">Informations</a>
+        </nav>
+    </header>
+    <main>
+        <div>
+            Type d'affichage
+            <label>
+                <input type="radio" name="affichage" value="liste" checked> 
+                Liste
+            </label>
+            <label>
+                <input type="radio" name="affichage" value="cartes" checked>
+                Cartes
+            </label>
+        </div>
+
+        <section class="liste-apprenants"> 
+            <h2>Liste des apprenants</h3> 
+            <div class="liste-en-tete"> 
+                <div id="nom">Nom</div> 
+                <div id="prenom">Prénom</div> 
+                <div id="ville">Ville</div> 
+            </div>
+
+            <div id="detail">
+            <!-- Détail à ajouter dynamiquement --> 
+            </div>
+        </section>
+               
+    </main>
     
 </body>
 </html>
