@@ -22,31 +22,62 @@
         </nav>
     </header>
     <main>
-        <div>
-            Type d'affichage
+        <div id="type-affichage">
+            <p>Type d'affichage</p>
             <label>
                 <input type="radio" name="affichage" value="liste" checked> 
                 Liste
             </label>
             <label>
-                <input type="radio" name="affichage" value="cartes" checked>
+                <input type="radio" name="affichage" value="cartes">
                 Cartes
             </label>
         </div>
 
-        <section class="liste-apprenants"> 
+         
             <h2>Liste des apprenants</h3> 
-            <div class="liste-en-tete"> 
-                <div id="nom">Nom</div> 
-                <div id="prenom">Prénom</div> 
-                <div id="ville">Ville</div> 
-            </div>
 
-            <div id="detail">
-            <!-- Détail à ajouter dynamiquement --> 
+            <div id="conteneur-principal">
+            
+                <div id="conteneur-tableau">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nom</th>
+                                <th>Prénom</th>
+                                <th>Ville</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tableau-apprenants">
+                        <!-- à remplir avec JS à partir du fichier Json -->
+                            
+                        </tbody>
+
+                    </table>
+                </div>
+
+            <!-- bloc modal avec infos apprenants, à montrer en cliquant sur détail -->
+            <div id="bloc-modal">
+                <img id="photo-apprenant" src="Ressources/avatar.png" alt="photo apprenant">
+                
+                <div id="infos-apprenants">
+                    <p id="nom-modal">Nom : </p>
+                    <p id="prenom-modal">Prénom : </p>
+                    <p id="ville-modal">Ville : </p>
+                </div>
+
+                <div>
+                 <p>Anecdote sur l'apprenant :</p>  
+                    <div id="espace-anecdote">
+                    </div>
+                </div>
+
             </div>
-        </section>
-               
+        </div>
+         
     </main>
     
 </body>

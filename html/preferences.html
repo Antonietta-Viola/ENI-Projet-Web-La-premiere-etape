@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style.css">
-    <!-- ajouter script -->
+    <script defer src="../js/preferences.js"></script>
     <title>Préférences</title>
 </head>
 <body>
@@ -20,6 +20,27 @@
             <a class="options-menu" id="informations" href="informations.html">Informations</a>
         </nav>
     </header>
+    <main>
     <h1>Préférences du site</h1>
+   
+    <div id="formulaires">
+    <label for="theme">Thème du site : </label>
+    <select name="theme" id="theme">
+        <option value="clair">Clair</option>
+        <option value="sombre">Sombre</option>
+    </select>
+
+    <p>Format d'affichage de la liste des apprenants: </p>
+    <input type="radio" name="affichage-site" id="affichage-liste" value="liste" checked>
+    <label for="affichage-site">Liste (Table)</label><br>
+
+    <input type="radio" name="affichage-site" id="affichage-cartes" value="cartes">
+    <label for="affichage-site">Cartes (Grid)</label><br>
+    </div>
+
+    <a id="btn-accueil"href="../index.html">Retour à la page d'Accueil</a> 
+    <button id="btn-enregistrer" type="submit"> Enregistrer</button>
+
+    </main>
 </body>
 </html>
