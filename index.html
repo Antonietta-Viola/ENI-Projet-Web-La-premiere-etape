@@ -1,16 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
     <script defer src="js/script.js"></script>
     <title>PromoENI</title>
 </head>
 <body>
+
     <header>
         <div class="entete">
+        <a href="index.html">
         <img id="logo-eni" src="Ressources/logo.png" alt="Logo-ENI">
+        </a>
         <h2 id="annee-promo">Promo Dévéloppement Web et Web Mobile 11-2026</h2>
         </div>
         
@@ -21,6 +25,8 @@
             <a class="options-menu" id="informations" href="html/informations.html">Informations</a>
         </nav>
     </header>
+    
+    
     <main>
         <div id="type-affichage">
             <p>Type d'affichage</p>
@@ -35,50 +41,51 @@
         </div>
 
          
-            <h2>Liste des apprenants</h3> 
+        <h2>Liste des apprenants</h3> 
 
-            <div id="conteneur-principal">
+        <div id="conteneur-principal">
             
-                <div id="conteneur-tableau">
+            <!-- ajout via JS pour le mode cartes -->
+            <div id="conteneur-cartes"></div>
+            
+            <!-- ajout via JS pour le mode tableau -->
+            <div id="conteneur-tableau">
 
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Nom</th>
-                                <th>Prénom</th>
-                                <th>Ville</th>
-                                <th></th>
-                            </tr>
-                        </thead>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nom</th>
+                            <th>Prénom</th>
+                            <th>Ville</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableau-apprenants"></tbody>
+                </table>
+            </div>
 
-                        <tbody id="tableau-apprenants">
-                        <!-- à remplir avec JS à partir du fichier Json -->
-                            
-                        </tbody>
-
-                    </table>
-                </div>
-
-            <!-- bloc modal avec infos apprenants, à montrer en cliquant sur détail -->
-            <div id="bloc-modal">
+            <!-- bloc modale avec infos apprenants, à montrer en cliquant sur détail -->
+            <div id="bloc-modale">
                 <img id="photo-apprenant" src="Ressources/avatar.png" alt="photo apprenant">
                 
                 <div id="infos-apprenants">
-                    <p id="nom-modal">Nom : </p>
-                    <p id="prenom-modal">Prénom : </p>
-                    <p id="ville-modal">Ville : </p>
+                    <p id="nom-modale">Nom : </p>
+                    <p id="prenom-modale">Prénom : </p>
+                    <p id="ville-modale">Ville : </p>
                 </div>
 
                 <div>
-                 <p>Anecdote sur l'apprenant :</p>  
-                    <div id="espace-anecdote">
-                    </div>
+                    <p><strong>Anecdote sur l'apprenant :</strong></p>  
+                    <div id="espace-anecdote"></div>
                 </div>
 
+                <button id="fermer-modale">x</button>
             </div>
+
         </div>
-         
     </main>
+
+    <footer></footer>
     
 </body>
 </html>

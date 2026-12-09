@@ -5,7 +5,7 @@
       "nom" : "Guirbal",
       "prenom" : "Liam",
       "ville" : "Lunéville",
-      "avatar" : "",
+      "avatar" : "./Ressources/Photo-Liam.jpg",
       "anecdotes" : "Est écrivain depuis bientot 5 ans !",
       "coordonnees": {
         "latitude" : "48.5931",
@@ -17,7 +17,7 @@
       "nom" : "Viola",
       "prenom" : "Antonietta",
       "ville": "Savenay",
-      "avatar" : "",
+      "avatar" : "./Ressources/Photo-Antonietta.jpeg",
       "anecdotes" : "A vécu dans deux pays et travaillé dans cinq langues",
       "coordonnees": {
         "latitude" : "47.3577",
@@ -29,7 +29,7 @@
       "nom" : "Aboudaifane",
       "prenom" : "Driss",
       "ville": "Angers",
-      "avatar" : "",
+      "avatar" : "./Ressources/Photo-Driss.jpeg",
       "anecdotes" : "Pratique le judo depuis 22 ans",
       "coordonnees": {
         "latitude" : "47.4784",
