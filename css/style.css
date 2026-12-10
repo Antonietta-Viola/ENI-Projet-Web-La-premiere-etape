@@ -257,7 +257,7 @@ margin-bottom: 10px;
 
 .sombre .options-menu,
 .sombre #btn-accueil,
-.sombre #btn-enregistrer {
+.sombre #btn-enregistrer, .sombre .btn-detail {
     background-color: #232d3a;
     color: #8cc3f5;
 }
