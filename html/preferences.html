@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style.css">
     <script defer src="../js/preferences.js"></script>
-    <script src="../js/theme.js"></script>
+    <script src="../js/informations.js"></script>
     <title>Préférences</title>
 </head>
 <body>
@@ -14,7 +14,7 @@
         <a href="../index.html">
         <img id="logo-eni" src="../Ressources/logo.png" alt="Logo-ENI">
         </a>
-        <h2 id="annee-promo">Promo Dévéloppement Web et Web Mobile 11-2026</h2>
+        <h2 id="nomPromo"></h2>
         </div>
         <nav class="menu">
             <a class="options-menu" id="accueil" href="../index.html">Accueil</a>
@@ -29,16 +29,16 @@
     <div id="formulaires">
     <label for="theme">Thème du site : </label>
     <select name="theme" id="theme">
-        <option value="clair">Clair</option>
-        <option value="sombre">Sombre</option>
+        <option id="clair" value="clair">Clair</option>
+        <option id="sombre" value="sombre">Sombre</option>
     </select>
 
     <p>Format d'affichage de la liste des apprenants: </p>
     <input type="radio" name="affichage-site" id="affichage-liste" value="liste" checked>
-    <label for="affichage-site">Liste (Table)</label><br>
+    <label for="affichage-liste">Liste (Table)</label><br>
 
     <input type="radio" name="affichage-site" id="affichage-cartes" value="cartes">
-    <label for="affichage-site">Cartes (Grid)</label><br>
+    <label for="affichage-cartes">Cartes (Grid)</label><br>
     </div>
 
     <a id="btn-accueil"href="../index.html">Retour à la page d'Accueil</a> 

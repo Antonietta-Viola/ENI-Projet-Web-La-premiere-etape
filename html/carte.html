@@ -6,14 +6,23 @@
     <title>Carte</title>
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
+    <script src="../js/preferences.js"></script>
+    <script src="../js/informations.js"></script>
+    <script type="importmap">
+        {"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
+    </script>
+
     
+    <script type="module" src="../js/carte.js"></script>
+    </head>
+    <body>
    
     <header>
         <div class="entete">
             <a href="../index.html">
             <img id="logo-eni" src="../Ressources/logo.png" alt="Logo-ENI">
             </a>
-            <h2 id="annee-promo">Promo Développement Web et Web Mobile 11-2026</h2>
+            <h2 id="nomPromo"></h2>
         </div>
 
         <nav class="menu">
@@ -28,7 +37,11 @@
     <main>
         <h1>Carte</h1>
 
-    
+        
+        <div id="map"></div>
+
+        <a id="btn-accueil" href="../index.html">Retour à la page d'Accueil</a>
+    </main>
 
     <footer></footer>
 

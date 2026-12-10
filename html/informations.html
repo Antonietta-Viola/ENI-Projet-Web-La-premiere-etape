@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style.css">
-    <script src="../js/theme.js"></script>
+    <script defer src="../js/preferences.js"></script>
+    <script defer src="../js/script.js"></script>
+    <script defer src="../js/informations.js"></script>
     <title>Informations</title>
 </head>
 <body>
@@ -13,7 +15,7 @@
         <a href="../index.html">
         <img id="logo-eni" src="../Ressources/logo.png" alt="Logo-ENI">
         </a>
-        <h2 id="annee-promo">Promo Dévéloppement Web et Web Mobile 11-2026</h2>
+        <h2 id="nomPromo"></h2>
         </div>
         <nav class="menu">
             <a class="options-menu" id="accueil" href="../index.html">Accueil</a>
@@ -24,14 +26,14 @@
     </header>
     <h1>Informations générales</h1>
     <main>
-        <p id="duree-formation">Formation du 09/11/2026 au 25/06/2027</p>
+        <p>Formation du <span id="debutFormation"> </span> au <span id="finFormation"> </span> </p>
 
-        <p> Nombre d'apprenants: 3 </p>
+        <p> Nombre d'apprenants: <span id="nombreApprenants"></span></p>
 
         <div id="conteneur-infogen">
             <div id="texte-description">
                 <h3>Description</h3>
-                <p>La formation Développeur Web et Web Mobile de l'ENI prépare au titre professionnel de niveau 5 (Bac+2). Elle permet d'acquérir les compétences nécessaires pour concevoir, développer et maintenir des applications web et mobiles. Les apprenants se forment aux technologies Front-End et Back-End telles que HTML, CSS, JavaScript, Java, PHP, Symfony, Node.js ainsi qu'aux bases de données, à travers des projets pratiques et des mises en situation professionnelles.</p>
+                <p id="descriptionFormation"></p>
             </div>
         
             <div id="liens-utiles">

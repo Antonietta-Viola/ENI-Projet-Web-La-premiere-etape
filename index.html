@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/theme.js"></script>
+    <script defer src="js/preferences.js"></script>
     <script defer src="js/script.js"></script>
+    <script defer src="../js/informations.js"></script>
     <title>PromoENI</title>
 </head>
 <body>
@@ -15,7 +16,7 @@
         <a href="index.html">
         <img id="logo-eni" src="Ressources/logo.png" alt="Logo-ENI">
         </a>
-        <h2 id="annee-promo">Promo Dévéloppement Web et Web Mobile 11-2026</h2>
+        <h2 id="nomPromo"></h2>
         </div>
         
         <nav class="menu">
@@ -41,14 +42,14 @@
         </div>
 
          
-        <h2>Liste des apprenants</h3> 
+        <h2>Liste des apprenants</h2> 
 
         <div id="conteneur-principal">
             
-            <!-- ajout via JS pour le mode cartes -->
+          
             <div id="conteneur-cartes"></div>
             
-            <!-- ajout via JS pour le mode tableau -->
+         
             <div id="conteneur-tableau">
 
                 <table>
@@ -64,7 +65,7 @@
                 </table>
             </div>
 
-            <!-- bloc modale avec infos apprenants, à montrer en cliquant sur détail -->
+          
             <div id="bloc-modale">
                 <img id="photo-apprenant" src="Ressources/avatar.png" alt="photo apprenant">
                 

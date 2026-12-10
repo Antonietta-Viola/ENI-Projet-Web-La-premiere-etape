@@ -1,4 +1,9 @@
-{
+{ 
+  "nom-promo" : "Dévéloppement Web et Web Mobile 11-2026",
+  "date-debut" : "09/11/2026",
+  "date-fin" : "25/06/2027",
+  "description" : "La formation Développeur Web et Web Mobile de l'ENI prépare au titre professionnel de niveau 5 (Bac+2). Elle permet d'acquérir les compétences nécessaires pour concevoir, développer et maintenir des applications web et mobiles. Les apprenants se forment aux technologies Front-End et Back-End telles que HTML, CSS, JavaScript, Java, PHP, Symfony, Node.js ainsi qu'aux bases de données, à travers des projets pratiques et des mises en situation professionnelles.",
+  "nombre-apprenants" : "3",
   "apprenants" : [
     {
      "id" : 1,
