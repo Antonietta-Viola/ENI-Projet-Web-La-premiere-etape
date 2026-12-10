@@ -11,7 +11,6 @@ new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 }).addTo(carte);
 
-/*Récupération du fichier json et appel de la fonction ajouterPoints*/
 fetch('../promo.json')
     .then(response => response.json())
     .then(json => ajouterPoints(json.apprenants));

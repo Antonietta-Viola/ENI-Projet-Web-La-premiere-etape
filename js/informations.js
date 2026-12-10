@@ -2,19 +2,24 @@ fetch('../promo.json')
     .then(response => response.json())
     .then(json => {
 
-        document.getElementById("nomPromo").textContent =
-            json["nom-promo"];
+        if (document.getElementById("nomPromo")) {
+            document.getElementById("nomPromo").textContent = json["nom-promo"];
+        }
 
-        document.getElementById("debutFormation").textContent =
-            json["date-debut"];
+        if (document.getElementById("debutFormation")) {
+            document.getElementById("debutFormation").textContent = json["date-debut"];
+        }
 
-        document.getElementById("finFormation").textContent =
-            json["date-fin"];
+        if (document.getElementById("finFormation")) {
+            document.getElementById("finFormation").textContent = json["date-fin"];
+        }
 
-        document.getElementById("nombreApprenants").textContent =
-            json["nombre-apprenants"];
+        if (document.getElementById("nombreApprenants")) {
+            document.getElementById("nombreApprenants").textContent = json["nombre-apprenants"];
+        }
 
-        document.getElementById("descriptionFormation").textContent =
-            json["description"];
+        if (document.getElementById("descriptionFormation")) {
+            document.getElementById("descriptionFormation").textContent = json["description"];
+        }
 
     });

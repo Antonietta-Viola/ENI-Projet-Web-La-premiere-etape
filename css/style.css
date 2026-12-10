@@ -32,7 +32,6 @@ footer {
    EN-TÊTE ET MENU
    ================= */
 
-/* Utilisation de l'IA pour retrouver le code rgba du logo fourni */
 header {
     background-color: rgba(18, 78, 128, 1);
     padding: 30px;
@@ -138,15 +137,17 @@ td.detail {
 }
 
 .btn-detail {
-    position: absolute;
-    bottom: 15px;
-    right: 15px;
     cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    color: rgba(18, 78, 128, 1);
+    font-weight: bold;
+    text-decoration: underline;
 }
 
 /*Bloc modale*/
 
-/*utilisation de l'IA  pour les 4 premières lignes de ce bloc car je n'arrivais pas à centrer la modale*/
+/*utilisation de l'IA  pour les 4 premières lignes de ce bloc car je n'arrivais pas à centrer la modale 
+ainsi que pour le code de la box shadow me permettant d'avoir aisi un fond complétement obscuré à l'apparition de la modale*/
 #bloc-modale {
     position: fixed;
     top: 50%;
@@ -170,13 +171,14 @@ td.detail {
 #fermer-modale {
     position: absolute;
     top: 15px;
-    right: 15px;
-    border-radius: 50%;         
-    color: black;
+    right: 15px;       
+    color: rgba(18, 78, 128, 1);
     font-weight: bold;
     cursor: pointer;
-    width: 32px;
-    height: 32px;
+    width: 21px;
+    height: 21px;
+    border: 1px solid white;
+    border-radius: 20%;
 }
 
 
@@ -244,8 +246,6 @@ margin-top: 10px;
 margin-bottom: 10px;
 }
 
-
-
 /* ============
    MODE SOMBRE
    ============ */
@@ -287,31 +287,55 @@ margin-bottom: 10px;
    =============== */
 
 @media screen and (max-width: 768px) {
+    
+    header { 
+        padding: 15px; 
+    }
+    .entete { 
+        flex-direction: column; gap: 10px; 
+    }
+    #logo-eni { 
+        width: 80px; height: auto; 
+    }
+    #nomPromo { 
+        font-size: 1.2rem; text-align: center; 
+    }
+    #menu { 
+        width: 100%; flex-wrap: wrap; justify-content: center; 
+    }
+
+    #conteneur-principal { 
+        flex-direction: column; align-items: center; 
+    }
+    
+    
+    #texte-description { 
+        padding: 12px; 
+        font-size: 14px; 
+    }
+
+    th, td { 
+        padding: 4px; 
+        font-size: 17px; 
+    }
+
+    .btn-detail { 
+        padding: 4px; 
+        font-size: 12px; 
+    }
 
     #bloc-modale {
-        width: 60%;
-        height: 30%;
-        height: auto;
+        width: 70%;
         flex-direction: column;
+        align-items: center;
         margin-top: 20px;
     }
 
-    #conteneur-principal {
-        flex-direction: column;
+    #photo-apprenant { 
+        width: 100px; margin: auto; 
     }
-
-     #photo-apprenant {
-        width: 100px;
-        margin: auto;
-    }
-
-    #infos-apprenants {
-        width: 60%;
-    }
-
-    #espace-anecdote {
+    #infos-apprenants,
+    #espace-anecdote { 
         width: 80%;
-        overflow-wrap: break-word;
     }
-
 }

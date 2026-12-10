@@ -71,3 +71,4 @@ if (themeActuel === "clair") {
     document.documentElement.classList.add("clair");
     document.documentElement.classList.remove("sombre");
 }
+
