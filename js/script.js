@@ -1,22 +1,15 @@
-let apprenants = [];
-
-fetch('../promo.json')
+fetch('promo.json')
     .then(response => response.json())
     .then(json => {
-        apprenants = json.apprenants;
-        afficherApprenants();
-
+        afficherApprenants(json.apprenants);
     });
 
-/*utilisation de l'IA pour la génération du bouton "Détail" */
-function afficherApprenants() {
+/*utilisation de l'IA pour la génération du bouton "Détail" avec le data position */
+function afficherApprenants(apprenants) {
 
     let tableau = document.getElementById("tableau-apprenants");
     let cartes = document.getElementById("conteneur-cartes");
 
-    if (!tableau || !cartes) {
-        return;
-    }
 
     for (let i = 0; i < apprenants.length; i++) {
 
@@ -57,8 +50,8 @@ function changerAffichage() {
 
 let radios = document.querySelectorAll('input[name="affichage"]');
 
-for (const radio of radios) {
-    radio.addEventListener("change", changerAffichage);
+for (let i = 0; i < radios.length; i++) {
+    radios[i].addEventListener("change", changerAffichage);
 }
 
 const affichageSite = localStorage.getItem("affichage-site");

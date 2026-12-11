@@ -1,60 +1,53 @@
-function enregistrerPreferences() {
-    let selectTheme = document.getElementById("theme");
-    let radioListe = document.getElementById("affichage-liste");
+let boutonEnregistrer = document.getElementById("btn-enregistrer");
 
-    if (!selectTheme) {
-        return;
-    }
-
-    let theme = selectTheme.value;
-    let affichageSite;
-
-    if (radioListe && radioListe.checked) {
-        affichageSite = "liste";
-    } else {
-        affichageSite = "cartes";
-    }
-
-    localStorage.setItem("theme", theme);
-    localStorage.setItem("affichage-site", affichageSite);
-
-    if (theme === "sombre") {
-        document.documentElement.classList.add("sombre");
-        document.documentElement.classList.remove("clair");
-    } else {
-        document.documentElement.classList.add("clair");
-        document.documentElement.classList.remove("sombre");
-    }
+if (boutonEnregistrer) {
+    boutonEnregistrer.addEventListener("click", enregistrerPreferences);
 }
 
-let bouton = document.getElementById("btn-enregistrer");
+function enregistrerPreferences() {
+    let themeChoisi = document.getElementById("theme").value;
+    let boutonListe = document.getElementById("affichage-liste");
 
-if (bouton) {
-    bouton.addEventListener("click", enregistrerPreferences);
+    if (themeChoisi === "sombre") {
+        localStorage.setItem("theme", "sombre");
+        document.documentElement.classList.add("sombre");
+    } else {
+        localStorage.setItem("theme", "clair");
+        document.documentElement.classList.remove("sombre");
+    }
+
+    if (boutonListe.checked) {
+        localStorage.setItem("affichage-site", "liste");
+    } else {
+        localStorage.setItem("affichage-site", "cartes");
+    }
 }
 
 function chargerPreferences() {
-    let theme = localStorage.getItem("theme");
-    let affichageSite = localStorage.getItem("affichage-site");
+    let themeEnregistre = localStorage.getItem("theme");
+    let affichageEnregistre = localStorage.getItem("affichage-site");
 
-    let selectTheme = document.getElementById("theme");
-    let radioListe = document.getElementById("affichage-liste");
-    let radioCartes = document.getElementById("affichage-cartes");
+    let menuTheme = document.getElementById("theme");
+    let boutonListe = document.getElementById("affichage-liste");
+    let boutonCartes = document.getElementById("affichage-cartes");
 
-    if (selectTheme && theme) {
-        selectTheme.value = theme;
+    if (menuTheme && themeEnregistre === "clair") {
+        menuTheme.value = "clair";
+    }
+    if (menuTheme && themeEnregistre === "sombre") {
+        menuTheme.value = "sombre";
     }
 
-    if (radioListe && affichageSite === "liste") {
-        radioListe.checked = true;
+    if (boutonListe && affichageEnregistre === "liste") {
+        boutonListe.checked = true;
     }
-
-    if (radioCartes && affichageSite === "cartes") {
-        radioCartes.checked = true;
+    if (boutonCartes && affichageEnregistre === "cartes") {
+        boutonCartes.checked = true;
     }
 }
 
 chargerPreferences();
+
 
 /* ======
    THEME
@@ -64,11 +57,4 @@ let themeActuel = localStorage.getItem("theme");
 
 if (themeActuel === "sombre") {
     document.documentElement.classList.add("sombre");
-    document.documentElement.classList.remove("clair");
 }
-
-if (themeActuel === "clair") {
-    document.documentElement.classList.add("clair");
-    document.documentElement.classList.remove("sombre");
-}
-

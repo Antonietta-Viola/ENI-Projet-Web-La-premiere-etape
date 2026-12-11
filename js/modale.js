@@ -1,17 +1,16 @@
-let details = document.querySelectorAll('.detail');
 
-/*utilisation de l'IA pour le if detail */
+/* Utilisation de l'IA pour `closest('.btn-detail')` et `dataset.position`, car je n'arrivais pas à associer le clic sur « Détail » au profil de chaque apprenant */
 document.addEventListener('click', function (event) {
     let detail = event.target.closest('.btn-detail');
 
     if (detail) {
-        structureModale(detail.dataset.position);
+        fetch('promo.json')
+            .then(response => response.json())
+            .then(json => afficherModale(json.apprenants[detail.dataset.position]));
     }
 });
 
-function structureModale(position) {
-
-    let apprenant = apprenants[position];
+function afficherModale(apprenant) {
 
     document.getElementById('nom-modale').innerHTML = '<strong>Nom</strong>: ' + apprenant.nom;
 

@@ -20,8 +20,8 @@ function ajouterPoints(apprenants) {
     for (let i = 0; i < apprenants.length; i++) {
         let apprenant = apprenants[i];
 
-        let latitude = Number(apprenant.coordonnees.latitude);
-        let longitude = Number(apprenant.coordonnees.longitude);
+        let latitude = apprenant.coordonnees.latitude;
+        let longitude = apprenant.coordonnees.longitude;
 
         let texte = apprenant.prenom + ' ' + apprenant.nom  + ' - ' +  apprenant.ville;
 
